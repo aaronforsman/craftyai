@@ -1,0 +1,37 @@
+[
+  {
+    "userId": "u_IUkM3C5ulRfW",
+    "projectHistory": [
+      {
+        "projectId": "p_GrbRfjwSk5pC",
+        "title": "Clay & Yarn Jellyfish",
+        "status": "in-progress",
+        "date": "2026-05-03T21:36:27.858Z"
+      },
+      {
+        "projectId": "p_CIXA9pkwcn_8",
+        "title": "Personalized Name Clips",
+        "status": "finished",
+        "date": "2026-05-03T21:33:41.362Z"
+      },
+      {
+        "projectId": "p_pJdSdPul5LAb",
+        "title": "New project",
+        "status": "in-progress",
+        "date": "2026-05-03T21:00:11.084Z"
+      },
+      {
+        "projectId": "p_UdHpt876-fah",
+        "title": "Paper Flowers",
+        "status": "in-progress",
+        "date": "2026-05-03T20:56:24.856Z"
+      }
+    ],
+    "supplyAffinity": [
+      "paper",
+      "paint"
+    ],
+    "flaggedPreferences": [],
+    "lastProjectId": "p_GrbRfjwSk5pC"
+  }
+]

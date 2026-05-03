@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+  body {
+    @apply bg-chalk text-ink font-sans;
+    -webkit-font-smoothing: antialiased;
+    -webkit-tap-highlight-color: transparent;
+  }
+  h1 {
+    @apply text-h1 text-plum font-display;
+  }
+  h2 {
+    @apply text-h2 text-plum font-display;
+  }
+  h3 {
+    @apply text-h3 text-ink font-display;
+  }
+  ::selection {
+    background: #ffd166;
+    color: #2b2523;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-coral px-6 py-3 text-white font-bold transition active:scale-[0.98] hover:bg-coral-dark disabled:opacity-50 disabled:pointer-events-none;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border-[1.5px] border-plum px-6 py-3 text-plum font-bold transition hover:bg-plum hover:text-white disabled:opacity-50;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-4 py-2 text-coral font-semibold hover:underline;
+  }
+  .btn-danger {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-amber px-5 py-2.5 text-white font-bold transition active:scale-[0.98];
+  }
+  .card {
+    @apply rounded-card bg-pebble p-6 shadow-card transition;
+  }
+  .card-hover {
+    @apply hover:shadow-cardHover hover:-translate-y-0.5;
+  }
+  .input-base {
+    @apply w-full rounded-chip bg-pebble border-[1.5px] border-pencil/40 px-4 py-3 text-ink placeholder:text-pencil focus:outline-none focus:border-coral focus:bg-white transition;
+  }
+  .pill {
+    @apply inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-chip font-mono;
+  }
+  .supply-chip {
+    @apply inline-flex items-center gap-1.5 rounded-chip bg-sunshine text-plum px-3 py-1.5 text-chip font-mono;
+  }
+  .supply-chip-add {
+    @apply inline-flex items-center gap-1.5 rounded-chip border-2 border-dashed border-pencil/60 text-pencil px-3 py-1.5 text-chip font-mono hover:border-coral hover:text-coral cursor-pointer;
+  }
+  .quick-reply {
+    @apply inline-flex items-center rounded-full bg-lavender/70 text-plum px-4 py-2 text-sm font-semibold transition active:bg-coral active:text-white hover:bg-lavender;
+  }
+  .quick-reply-flat {
+    @apply inline-flex items-center rounded-full bg-pebble border border-pencil/30 text-ink px-4 py-2 text-sm font-semibold transition hover:bg-lavender/40;
+  }
+  .glossary {
+    @apply underline decoration-dotted decoration-coral underline-offset-2 cursor-pointer;
+  }
+}
+
+@layer utilities {
+  .safe-bottom {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  .safe-top {
+    padding-top: env(safe-area-inset-top);
+  }
+  .scroll-fade {
+    mask-image: linear-gradient(to bottom, transparent, black 12px, black calc(100% - 12px), transparent);
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+}

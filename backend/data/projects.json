@@ -1,0 +1,219 @@
+[
+  {
+    "id": "p_UdHpt876-fah",
+    "userId": "u_IUkM3C5ulRfW",
+    "title": "Paper Flowers",
+    "status": "in-progress",
+    "flowOrigin": "UNCLEAR",
+    "plan": null,
+    "supplyInventory": [
+      {
+        "name": "printer paper",
+        "confirmed": false,
+        "required": true
+      }
+    ],
+    "currentState": "INVENTORY",
+    "currentStepIndex": 0,
+    "emoji": "🌼",
+    "createdAt": "2026-05-03T20:55:53.423Z",
+    "updatedAt": "2026-05-03T20:56:24.856Z"
+  },
+  {
+    "id": "p_pJdSdPul5LAb",
+    "userId": "u_IUkM3C5ulRfW",
+    "title": "New project",
+    "status": "in-progress",
+    "flowOrigin": "UNCLEAR",
+    "plan": null,
+    "supplyInventory": [
+      {
+        "name": "clothespins",
+        "confirmed": false,
+        "required": true
+      }
+    ],
+    "currentState": "INVENTORY",
+    "currentStepIndex": 0,
+    "createdAt": "2026-05-03T20:59:50.771Z",
+    "updatedAt": "2026-05-03T21:00:11.084Z"
+  },
+  {
+    "id": "p_CIXA9pkwcn_8",
+    "userId": "u_IUkM3C5ulRfW",
+    "title": "Personalized Name Clips",
+    "status": "finished",
+    "flowOrigin": "UNCLEAR",
+    "plan": {
+      "title": "Personalized Name Clips",
+      "difficulty": "beginner",
+      "estimatedMinutes": 30,
+      "tags": [
+        "gifts",
+        "personalized",
+        "back to school",
+        "accessories"
+      ],
+      "supplies": [
+        "clothespins",
+        "markers",
+        "glitter glue",
+        "plastic letters",
+        "hot glue gun"
+      ],
+      "steps": [
+        {
+          "title": "Plan your clips",
+          "body": "Decide whose names you're making clips for and pick which clothespins you'll use for each person.",
+          "tip": "Lay out the plastic letters for each name first so you know they all fit before you start decorating."
+        },
+        {
+          "title": "Decorate with markers",
+          "body": "Draw patterns, doodles, or a background color on each clothespin using markers. Let them dry for a minute before moving on.",
+          "tip": "Stripes and dots are quick but look really sharp — no need to overthink it!"
+        },
+        {
+          "title": "Add glitter glue details",
+          "body": "Use glitter glue to add outlines, dots, or extra flair on top of your marker design. Let it dry fully before the next step.",
+          "tip": "Glitter glue takes a little while to dry — do all your clips and come back to them."
+        },
+        {
+          "title": "Hot glue the letters",
+          "body": "Put a small dot of hot glue on the back of each plastic letter and press it firmly onto the clothespin. Hold for 10 seconds.",
+          "tip": "Ask a grown-up to help with the hot glue gun if you need it — the tip gets really hot."
+        },
+        {
+          "title": "Let everything set",
+          "body": "Leave the finished clips flat for 10-15 minutes so the glue fully hardens before clipping them onto anything."
+        }
+      ]
+    },
+    "supplyInventory": [
+      {
+        "name": "clothespins",
+        "confirmed": true,
+        "required": true
+      },
+      {
+        "name": "markers",
+        "confirmed": true,
+        "required": true
+      },
+      {
+        "name": "plastic letters",
+        "confirmed": false,
+        "required": true
+      },
+      {
+        "name": "hot glue gun",
+        "confirmed": false,
+        "required": true
+      }
+    ],
+    "currentState": "COMPLETE",
+    "currentStepIndex": 5,
+    "createdAt": "2026-05-03T21:05:31.768Z",
+    "updatedAt": "2026-05-03T21:33:41.362Z"
+  },
+  {
+    "id": "p_GrbRfjwSk5pC",
+    "userId": "u_IUkM3C5ulRfW",
+    "title": "Clay & Yarn Jellyfish",
+    "status": "in-progress",
+    "flowOrigin": "UNCLEAR",
+    "plan": {
+      "title": "Clay & Yarn Jellyfish",
+      "difficulty": "beginner",
+      "estimatedMinutes": 45,
+      "tags": [
+        "clay",
+        "yarn",
+        "sculpture",
+        "hanging",
+        "ocean"
+      ],
+      "supplies": [
+        "clay",
+        "red yarn",
+        "paint",
+        "tape",
+        "paper",
+        "scissors"
+      ],
+      "steps": [
+        {
+          "title": "Sculpt the bell",
+          "body": "Roll your clay into a smooth dome shape — that's the jellyfish's bell (its body). Make it as big or small as you want, but palm-sized works great. Press the bottom slightly flat so it's stable while it dries.",
+          "tip": "Pinch the edges of the dome thinner to make it look more like a real jellyfish bell."
+        },
+        {
+          "title": "Add a hanging loop",
+          "body": "Cut a small piece of yarn and press both ends into the top of the clay dome to form a loop. Make sure it's pushed in deep enough to hold once the clay dries.",
+          "tip": "You can tape the loop down lightly while the clay dries so it doesn't slip out."
+        },
+        {
+          "title": "Make tentacle holes",
+          "body": "Use a pencil tip or your finger to poke 6–10 small holes around the bottom edge of the bell. These are where your yarn tentacles will go later.",
+          "tip": "Space them out evenly so the tentacles hang nicely."
+        },
+        {
+          "title": "Let the clay dry",
+          "body": "Set your jellyfish bell aside and let it dry completely. This usually takes a few hours — check the clay packaging for exact time.",
+          "tip": "Don't rush this step! Painting wet clay can get messy."
+        },
+        {
+          "title": "Paint the bell",
+          "body": "Once dry, paint your jellyfish bell however you like. You could go solid, add spots, stripes, or a glowing gradient effect.",
+          "tip": "Let the first coat dry before adding details on top."
+        },
+        {
+          "title": "Attach the yarn tentacles",
+          "body": "Cut pieces of yarn in different lengths — some long, some short for a cool layered look. Thread or tie each piece through the holes around the bottom of the bell.",
+          "tip": "You can curl the yarn around a pencil for a few seconds to give the tentacles a wavy look."
+        },
+        {
+          "title": "Hang it up!",
+          "body": "Find a good spot — a doorway, ceiling, or window — and hang your jellyfish using the loop at the top. Step back and admire your work!",
+          "tip": "A window works great because the light will show off the yarn tentacles beautifully."
+        }
+      ]
+    },
+    "supplyInventory": [
+      {
+        "name": "clay",
+        "confirmed": true,
+        "required": true
+      },
+      {
+        "name": "red yarn",
+        "color": "red",
+        "confirmed": true,
+        "required": true
+      },
+      {
+        "name": "tape",
+        "confirmed": true,
+        "required": true
+      },
+      {
+        "name": "paint",
+        "confirmed": true,
+        "required": true
+      },
+      {
+        "name": "paper",
+        "confirmed": true,
+        "required": true
+      },
+      {
+        "name": "scissors",
+        "confirmed": true,
+        "required": true
+      }
+    ],
+    "currentState": "SUGGESTION",
+    "currentStepIndex": 0,
+    "createdAt": "2026-05-03T21:33:49.661Z",
+    "updatedAt": "2026-05-03T21:36:27.858Z"
+  }
+]

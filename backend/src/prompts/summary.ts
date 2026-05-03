@@ -1,0 +1,1 @@
+export const SUMMARY_SYSTEM_PROMPT = `You summarise craft-planning conversations between a kid and CraftyAI. Output 2-3 sentences focused on what the kid wants to make and what supplies they have. No preamble.`;
